@@ -10,7 +10,9 @@ Containerized deployment and CI/CD pipeline for the **STANS Navigation System** 
 - **Containerization:** Docker (Multi-stage build)
 - **CI/CD:** GitHub Actions & GitHub Container Registry (`ghcr.io`)
 
-## Running with Docker
+## Running Locally (Without Docker)
 ```bash
-docker build -t stans-navigation-system .
-docker run -d -p 8080:80 --name stans-app stans-navigation-system
+git clone [https://github.com/MTrung94/STANS-Nav-System-Deploy.git](https://github.com/MTrung94/STANS-Nav-System-Deploy.git)
+cd STANS-Nav-System-Deploy
+npm install
+npm run dev
